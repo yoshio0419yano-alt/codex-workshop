@@ -1,0 +1,10 @@
+# Copy the relevant sections into .codex/config.toml during Chapter 3.
+# Project-scoped MCP configuration is loaded by Codex for trusted projects.
+
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp"]
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["@playwright/mcp@latest"]
