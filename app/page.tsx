@@ -15,6 +15,8 @@ export default function HomePage() {
       </div>
       <div className="notice">
         <strong>Starter mode:</strong> 現在はモックデータで動作しています。Neon接続は研修中に実装します。
+        <br />
+        AIが生成した変更はdiffとテストを確認してから採用してください。
       </div>
     </section>
   );
